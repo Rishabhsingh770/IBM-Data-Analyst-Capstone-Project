@@ -1,4 +1,4 @@
-# 📊 IBM-Data-Analyst-Capstone-Technology-Trend-Analysis
+# 📊 IBM Data Analyst Capstone Project
 
 An end-to-end data analytics project completed as part of the IBM Data Analyst Professional Certificate.
 
